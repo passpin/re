@@ -1,0 +1,25 @@
+name: Build PrecisionSave
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: geode-sdk/build-geode-mod@main
+        id: build
+        with:
+          target: Android64
+          sdk: given
+          cli: '4.0.2'
+          bindings-ref: '942c5c24e4993ac16f82ab28ade8a010b289f2d3'
+          android-ndk-version: '29.0.14206865'
+          configure-args: '-DFMT_MODULE=OFF'
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PrecisionSave-Android64
+          path: ${{ steps.build.outputs.build-output }}
