@@ -1,0 +1,15 @@
+{
+  "geode": "6.1.0",
+  "gd": {"android": "2.2091"},
+  "id": "local.precision_save_2091",
+  "name": "Precision Save 2.2091 (Experimental)",
+  "version": "v0.1.0",
+  "developer": "Community test port",
+  "description": "Preserve object coordinates in save strings. Experimental Android port of the core High Precision Editor idea.",
+  "settings": {
+    "position": {"name": "Precise Position", "type": "bool", "default": true},
+    "rotation": {"name": "Precise Rotation", "type": "bool", "default": false},
+    "scale": {"name": "Precise Scale", "type": "bool", "default": false}
+  },
+  "links": {"source": "https://github.com/kxtbit/HighPrecisionEditor"}
+}
